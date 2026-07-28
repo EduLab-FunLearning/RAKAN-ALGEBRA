@@ -1,0 +1,6 @@
+{
+  "name": "RAKAN ALGEBRA",
+  "description": "Aplikasi Pembelajaran Algebra KSSM Interaktif 3D Chibi Kawaii dengan Nota, Latihan 6 Aras, Solver dan 8 Mini Games.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
